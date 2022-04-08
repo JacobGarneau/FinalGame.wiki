@@ -1,5 +1,8 @@
 Welcome to the wiki for my final game!
 
+**Link to the final game build on itch.io:**
+https://ja-gar.itch.io/cart-315-final-game
+
 **Thought process for the final game (based on iteration prototype feedback):**
 
 In the iteration stage of this game prototype, I learned that the way in which I was trying to convey my game's ideas was inadequate and that it led to a lot of confusion and feelings of powerlessness in the player, which is something I wanted to avoid. In order to remedy this, I decided to bring changes not to how the game itself functions, but to how I introduced the mechanics to the player.
